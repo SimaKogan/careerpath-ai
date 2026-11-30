@@ -24,13 +24,23 @@ public final class UserStore {
     private final Path file;
     private final Map<String, Object> clients = new LinkedHashMap<>();
 
+    private boolean persistWarned;
+
     public UserStore(Path dataDir) {
+        Path dir = dataDir;
         try {
-            Files.createDirectories(dataDir);
+            Files.createDirectories(dir);
+            if (!Files.isWritable(dir)) throw new IOException("not writable");
         } catch (IOException e) {
-            throw new IllegalStateException("Cannot create data dir " + dataDir, e);
+            // Read-only or foreign-owned volume (common in containers): keep working with a temp dir
+            try {
+                dir = Files.createTempDirectory("careerpath-data");
+                System.err.println("[store] " + dataDir + " is not writable, using " + dir + " (data is not durable)");
+            } catch (IOException e2) {
+                throw new IllegalStateException("Cannot create data dir " + dataDir, e2);
+            }
         }
-        this.file = dataDir.resolve("store.json");
+        this.file = dir.resolve("store.json");
         load();
     }
 
@@ -109,7 +119,11 @@ public final class UserStore {
             Files.writeString(tmp, Json.write(root), StandardCharsets.UTF_8);
             Files.move(tmp, file, StandardCopyOption.REPLACE_EXISTING, StandardCopyOption.ATOMIC_MOVE);
         } catch (IOException e) {
-            throw new IllegalStateException("Cannot persist store", e);
+            // Never fail a user request because of storage: data stays in memory for this run
+            if (!persistWarned) {
+                persistWarned = true;
+                System.err.println("[store] cannot write " + file + ", keeping data in memory only: " + e.getMessage());
+            }
         }
     }
 }

@@ -18,6 +18,7 @@ RUN chmod +x scripts/build.sh && scripts/build.sh
 FROM eclipse-temurin:21-jre
 WORKDIR /app
 COPY --from=api /app/build/careerpath.jar app.jar
+RUN mkdir -p /data && chown 1000:1000 /data
 ENV PORT=8080 DATA_DIR=/data
 VOLUME /data
 EXPOSE 8080
