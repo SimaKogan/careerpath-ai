@@ -3,7 +3,7 @@ build/
 *.jar
 
 # runtime data (user store)
-data/
+/data/
 
 # frontend
 frontend/node_modules/
