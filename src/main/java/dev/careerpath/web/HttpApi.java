@@ -230,7 +230,7 @@ public final class HttpApi {
                 ex.sendResponseHeaders(204, -1);
             } else if (path.startsWith("/api/")) {
                 status = handleApi(ex, method, path);
-            } else if ("GET".equals(method)) {
+            } else if ("GET".equals(method) || "HEAD".equals(method)) {
                 status = handleStatic(ex, path);
             } else {
                 status = sendJson(ex, 405, Map.of("error", "Method not allowed"));
@@ -284,6 +284,11 @@ public final class HttpApi {
             bytes = gzipCache.computeIfAbsent(path + "#" + bytes.length, k -> gzip(a.bytes()));
             ex.getResponseHeaders().set("Content-Encoding", "gzip");
         }
+        if ("HEAD".equals(ex.getRequestMethod())) {
+            ex.sendResponseHeaders(200, -1);
+            ex.close();
+            return 200;
+        }
         ex.sendResponseHeaders(200, bytes.length);
         try (OutputStream os = ex.getResponseBody()) { os.write(bytes); }
         return 200;
@@ -309,6 +314,11 @@ public final class HttpApi {
         byte[] bytes = Json.write(body).getBytes(StandardCharsets.UTF_8);
         ex.getResponseHeaders().set("Content-Type", "application/json; charset=utf-8");
         ex.getResponseHeaders().set("Cache-Control", "no-store");
+        if ("HEAD".equals(ex.getRequestMethod())) {
+            ex.sendResponseHeaders(status, -1);
+            ex.close();
+            return status;
+        }
         ex.sendResponseHeaders(status, bytes.length);
         try (OutputStream os = ex.getResponseBody()) { os.write(bytes); }
         return status;
