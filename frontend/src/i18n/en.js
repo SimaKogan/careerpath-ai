@@ -5,7 +5,7 @@ export default {
   'site.desc': 'Which professions are fading, which stay solid and which are just emerging. An AI advisor, an interest quiz and a personal learning plan.',
   'nav.catalog': 'Catalog', 'nav.advisor': 'AI advisor', 'nav.quiz': 'Quiz', 'nav.compare': 'Compare',
   'nav.saved': 'Saved', 'nav.about': 'About',
-  'a11y.home': 'CareerPath AI — home', 'a11y.nav': 'Main navigation', 'a11y.loading': 'Loading', 'a11y.lang': 'Language',
+  'a11y.home': 'CareerPath AI — home', 'a11y.menuOpen': 'Open menu', 'a11y.menuClose': 'Close menu', 'a11y.nav': 'Main navigation', 'a11y.loading': 'Loading', 'a11y.lang': 'Language',
   'theme.light': 'Light theme', 'theme.dark': 'Dark theme',
   'footer.note': 'The data is approximate: use it as a starting point, not as your only source.',
   'footer.source': 'Source code on GitHub',

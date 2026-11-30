@@ -5,7 +5,7 @@ export default {
   'site.desc': 'אילו מקצועות נעלמים, אילו נשארים יציבים ואילו רק מתחילים. יועץ בינה מלאכותית, שאלון תחומי עניין ותוכנית לימוד אישית.',
   'nav.catalog': 'קטלוג', 'nav.advisor': 'יועץ AI', 'nav.quiz': 'שאלון', 'nav.compare': 'השוואה',
   'nav.saved': 'שמורים', 'nav.about': 'על הפרויקט',
-  'a11y.home': 'CareerPath AI — לדף הבית', 'a11y.nav': 'ניווט ראשי', 'a11y.loading': 'טוען', 'a11y.lang': 'שפה',
+  'a11y.home': 'CareerPath AI — לדף הבית', 'a11y.menuOpen': 'פתיחת תפריט', 'a11y.menuClose': 'סגירת תפריט', 'a11y.nav': 'ניווט ראשי', 'a11y.loading': 'טוען', 'a11y.lang': 'שפה',
   'theme.light': 'מצב בהיר', 'theme.dark': 'מצב כהה',
   'footer.note': 'הנתונים הם הערכות: השתמשו בהם כנקודת פתיחה ולא כמקור יחיד.',
   'footer.source': 'קוד המקור ב-GitHub',

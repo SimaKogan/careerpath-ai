@@ -83,6 +83,14 @@ export default function App() {
   const route = useRoute();
   const saved = useSavedState();
   const debug = route.query.debug === '1';
+  const [menu, setMenu] = useState(false);
+  useEffect(() => { setMenu(false); }, [route.path, lang]);
+  useEffect(() => {
+    if (!menu) return undefined;
+    const onKey = (e) => { if (e.key === 'Escape') setMenu(false); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [menu]);
   return (
     <SavedProvider value={saved}>
       <header className="topbar">
@@ -91,7 +99,7 @@ export default function App() {
             <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="currentColor" /><path d="M14 44 L28 30 L36 38 L50 20" fill="none" stroke="var(--bg)" strokeWidth="5" strokeLinecap="round" strokeLinejoin="round" /><circle cx="50" cy="20" r="5" fill="var(--accent)" /></svg>
             <span dir="ltr">CareerPath<em>·AI</em></span>
           </a>
-          <nav className="nav" aria-label={t('a11y.nav')}>
+          <nav id="main-nav" className={`nav${menu ? ' open' : ''}`} aria-label={t('a11y.nav')}>
             {NAV.map(([to, key]) => (
               <a key={to} href={`#${to}`} className={route.path === to ? 'active' : ''}>
                 {t(key)}{to === '/saved' && saved.ids.size > 0 ? ` (${saved.ids.size})` : ''}
@@ -101,8 +109,15 @@ export default function App() {
           {debug && <ModePill />}
           <LangSwitch />
           <ThemeToggle />
+          <button className="icon-btn burger" aria-expanded={menu} aria-controls="main-nav"
+            aria-label={menu ? t('a11y.menuClose') : t('a11y.menuOpen')} onClick={() => setMenu(!menu)}>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+              {menu ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
+            </svg>
+          </button>
         </div>
       </header>
+      {menu && <div className="nav-backdrop" onClick={() => setMenu(false)} aria-hidden="true" />}
       {/* re-mounting on language change refetches all content in the new language */}
       <main key={lang}><Router route={route} /></main>
       <footer className="footer">
