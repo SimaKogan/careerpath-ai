@@ -10,7 +10,7 @@ function Results({ result, answers, onRestart, onToggleOld, includeOld }) {
   return (
     <div className="fade-in">
       <div className="result-grid">
-        <div className="section-card" style={{ position: 'sticky', top: 80 }}>
+        <div className="section-card profile-card">
           <h3>{t('quiz.yourProfile')}</h3>
           <Radar axes={axes} series={[{ name: t('quiz.you'), values: result.profile.map((p) => p.score), color: 'var(--accent)' }]} />
           <ul style={{ listStyle: 'none', padding: 0, margin: '8px 0 0', fontSize: '0.88rem', color: 'var(--muted)' }}>

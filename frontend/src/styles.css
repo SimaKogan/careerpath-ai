@@ -245,6 +245,7 @@ select.field { appearance: none; background-image: linear-gradient(45deg, transp
 .likert button:hover small, .likert button.on small { color: var(--bg); opacity: 0.8; }
 .quiz-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 22px; color: var(--muted); font-size: 0.85rem; }
 .result-grid { display: grid; grid-template-columns: 340px 1fr; gap: 28px; align-items: start; }
+.profile-card { position: sticky; top: 80px; }
 .match { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; text-decoration: none; margin-bottom: 10px; transition: transform 0.12s, border-color 0.12s; }
 .match:hover { transform: translateX(3px); border-color: var(--cat); }
 .match .emoji { font-size: 1.6rem; }
@@ -304,6 +305,7 @@ table.cmp { border-collapse: collapse; width: 100%; min-width: 640px; }
   .spectrum, .how { grid-template-columns: 1fr; }
   .stat-row { grid-template-columns: repeat(2, 1fr); }
   .two-col, .result-grid { grid-template-columns: 1fr; }
+  .profile-card { position: static; }
   .p-head { grid-template-columns: 1fr; }
   .cmp-pick { grid-template-columns: 1fr; }
   .mode-pill { display: none; }
