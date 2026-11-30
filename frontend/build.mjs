@@ -11,6 +11,7 @@ mkdirSync(out, { recursive: true });
 cpSync('index.html', `${out}/index.html`);
 cpSync('src/favicon.svg', `${out}/favicon.svg`);
 cpSync('src/theme.js', `${out}/theme.js`);
+cpSync('src/social-preview.png', `${out}/social-preview.png`);
 
 const ctx = await esbuild.context({
   entryPoints: { app: 'src/main.jsx' },

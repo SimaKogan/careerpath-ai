@@ -1,5 +1,14 @@
 # CareerPath AI
 
+<p align="center"><img src="docs/social-preview.png" alt="CareerPath AI: professions are changing, choose wisely" width="900"></p>
+
+<p align="center">
+  <a href="https://careerpath-ai-118e.onrender.com"><b>Live demo</b></a> ·
+  <a href="#quick-start">Quick start</a> ·
+  <a href="#architecture">Architecture</a><br>
+  <sub>The demo runs on a free tier and sleeps when idle: the first load can take up to a minute.</sub>
+</p>
+
 **Career guidance in Hebrew, English and Russian.** Which professions are fading, which stay solid and which are just emerging,
 with an AI advisor grounded in a knowledge base (RAG on Gemini / Vertex AI), an interest quiz (Holland RIASEC) and a personal skills roadmap.
 
