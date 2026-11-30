@@ -1,0 +1,19 @@
+# build output
+build/
+*.jar
+
+# runtime data (user store)
+data/
+
+# frontend
+frontend/node_modules/
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# secrets
+.env
+*.pem
