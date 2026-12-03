@@ -134,7 +134,7 @@ export default function Advisor({ query }) {
             <div key={m.id} className="msg bot">
               <div className="bubble">
                 {m.error
-                  ? <p>⚠️ {m.error}</p>
+                  ? <p><Icon name="warn" /> {m.error}</p>
                   : <Answer text={m.text} onCite={(n) => cite(m.id, n)} />}
                 {m.warning && <div className="warn">{m.warning}</div>}
                 {!m.error && debug && (

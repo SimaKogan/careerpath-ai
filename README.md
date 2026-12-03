@@ -24,6 +24,8 @@ with an AI advisor grounded in a knowledge base (RAG on Gemini / Vertex AI), an 
 |---|---|
 | ![Profession](docs/profession.png) | ![Hebrew](docs/profession-he.png) |
 
+![Catalog](docs/catalog.png)
+
 ## Why this exists
 
 Technology, AI in particular, is reshaping the job market faster than people can follow. The information exists but is scattered.
@@ -32,7 +34,7 @@ The in-app "About" page is written for users; this README is for developers.
 
 ## Features
 
-- **22 professions** in three categories (declining / stable / emerging) with search, filters and sorting. Search uses the same hybrid RAG index.
+- **42 professions** in three categories (declining / stable / emerging), including 20 IT and mathematics careers (data science, ML and MLOps, quant, actuary, cryptography, quantum software and more), with search, filters and sorting. Search uses the same hybrid RAG index. Every profession has its own line icon drawn for the app, coloured by category.
 - **Three languages: Hebrew, English, Russian**, with a full right-to-left layout for Hebrew. The language is detected from the browser, can be switched in the header and is sent to the API as `X-Lang`.
 - **AI advisor.** Answers are built only from retrieved knowledge-base fragments; every claim carries a source number `[n]`.
 - **Hallucination guard:** if a question is not covered by the knowledge base, the server answers with a refusal and does not call the model.
@@ -66,7 +68,7 @@ Requires only **JDK 21**. The built frontend is already in `src/main/resources/s
 ```bash
 ./scripts/build.sh                  # builds build/careerpath.jar
 java -jar build/careerpath.jar      # http://localhost:8080
-./scripts/test.sh                   # 47 checks, no JUnit needed
+./scripts/test.sh                   # 49 checks, no JUnit needed
 ```
 
 ### Frontend changes
@@ -133,7 +135,7 @@ All content endpoints accept the language via the `X-Lang` header or `?lang=` (`
 
 ## Tests
 
-`scripts/test.sh` runs 47 checks: JSON, Russian/English/Hebrew analyzers, three-language data consistency, retrieval quality in every language (including typos and off-topic guards), the RIASEC quiz, roadmap, the Vertex AI client against a local mock server (request shape and fallback) and end-to-end HTTP tests (validation, limits, language selection, storage restart, security).
+`scripts/test.sh` runs 49 checks: JSON, Russian/English/Hebrew analyzers, three-language data consistency, retrieval quality in every language (including typos and off-topic guards), the RIASEC quiz, roadmap, the Vertex AI client against a local mock server (request shape and fallback) and end-to-end HTTP tests (validation, limits, language selection, storage restart, security).
 
 ## Project structure
 

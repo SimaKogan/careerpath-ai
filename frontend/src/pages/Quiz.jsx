@@ -3,6 +3,7 @@ import { ErrorBox, Radar, Spinner, catClass } from '../components.jsx';
 import { useAsync, useTitle } from '../hooks.js';
 import { useI18n } from '../i18n.jsx';
 import { api } from '../api.js';
+import { ProfIcon } from '../profIcons.jsx';
 
 function Results({ result, answers, onRestart, onToggleOld, includeOld }) {
   const { t } = useI18n();
@@ -24,7 +25,7 @@ function Results({ result, answers, onRestart, onToggleOld, includeOld }) {
           <p className="note" style={{ marginTop: 0, marginBottom: 16 }}>{t('quiz.matchNote')}</p>
           {result.matches.map((m) => (
             <a key={m.id} href={`#/profession/${m.id}`} className={`match ${catClass(m.category)}`}>
-              <span className="emoji" aria-hidden="true">{m.icon}</span>
+              <ProfIcon id={m.icon} size="sm" />
               <span><b>{m.title}</b><small>{m.categoryLabel} · {m.why}</small></span>
               <span className="pct">{m.score}%</span>
             </a>

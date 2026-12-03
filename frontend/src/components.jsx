@@ -1,8 +1,10 @@
+import { ProfIcon } from './profIcons.jsx';
 import { navigate, useSaved } from './hooks.js';
 import { useI18n } from './i18n.jsx';
 
 // ---------- icons ----------
 const paths = {
+  warn: 'M12 3.5 2.8 19.5h18.4zM12 10v4.5M12 17.2h.01',
   heart: 'M12 21s-7-4.6-9.3-9.1C1 8.6 2.9 5 6.3 5c2 0 3.2 1.1 3.7 2 .5-.9 1.7-2 3.7-2 3.4 0 5.3 3.6 3.6 6.9C19 16.4 12 21 12 21z',
   moon: 'M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z',
   sun: 'M12 4V2m0 20v-2m8-8h2M2 12h2m13.7-5.7 1.4-1.4M4.9 19.1l1.4-1.4m0-11.4L4.9 4.9m14.2 14.2-1.4-1.4M12 17a5 5 0 1 0 0-10 5 5 0 0 0 0 10z',
@@ -53,7 +55,7 @@ export function Spinner() {
   const { t } = useI18n();
   return <div className="center"><span className="spinner" role="status" aria-label={t('a11y.loading')} /></div>;
 }
-export const ErrorBox = ({ message }) => <div className="error" role="alert">⚠️ {message}</div>;
+export const ErrorBox = ({ message }) => <div className="error" role="alert"><Icon name="warn" /> {message}</div>;
 
 export function SaveButton({ id }) {
   const { t } = useI18n();
@@ -74,7 +76,7 @@ export function ProfessionCard({ p }) {
     <a className={`card fade-in ${catClass(p.category)}`} href={`#/profession/${p.id}`}>
       <SaveButton id={p.id} />
       <div className="top">
-        <div className="emoji" aria-hidden="true">{p.icon}</div>
+        <ProfIcon id={p.icon} />
         <div>
           <span className="badge">{p.categoryLabel}</span>
           <h3>{p.title}</h3>

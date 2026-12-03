@@ -28,7 +28,7 @@ export default function Catalog({ query }) {
       <div className="toolbar">
         <div className="chips" role="tablist" aria-label={t('catalog.tabs')}>
           {TABS.map((k) => (
-            <button key={k} role="tab" aria-selected={category === k} className={`chip ${category === k ? 'on' : ''}`}
+            <button key={k} role="tab" aria-selected={category === k} data-cat={k} className={`chip ${category === k ? 'on' : ''}`}
               onClick={() => navigate(k === 'all' ? '/catalog' : `/catalog?cat=${k}`)}>{t(`cat.${k}`)}</button>
           ))}
         </div>

@@ -19,7 +19,7 @@ export default {
   'weeks': ({ n }) => one(n, 'week', 'weeks'),
   'weeks.short': ({ n }) => one(n, 'wk', 'wks'),
 
-  'cat.all': 'All', 'cat.old': '🕰 Declining', 'cat.stable': '🏛 Stable', 'cat.new': '🚀 Emerging',
+  'cat.all': 'All', 'cat.old': 'Declining', 'cat.stable': 'Stable', 'cat.new': 'Emerging',
   'cat.old.desc': 'Routine roles that automation replaces first.',
   'cat.stable.desc': 'Professions where people, responsibility and hands-on work matter.',
   'cat.new.desc': 'Fields growing with AI, the cloud and clean energy.',

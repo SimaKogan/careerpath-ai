@@ -3,6 +3,7 @@ import { Dots, ErrorBox, Icon, Meter, ProfessionCard, SaveToggle, Spinner, catCl
 import { useAsync, useDebounced, useTitle } from '../hooks.js';
 import { useI18n } from '../i18n.jsx';
 import { api } from '../api.js';
+import { ProfIcon } from '../profIcons.jsx';
 
 const SECTIONS = ['overview', 'day', 'outlook', 'entry', 'risks'];
 
@@ -76,7 +77,7 @@ export default function Profession({ id }) {
       <div className="p-head">
         <div>
           <span className="badge">{data.categoryLabel}</span>
-          <h1><span aria-hidden="true">{p.icon}</span> {p.title}</h1>
+          <div className="p-title"><ProfIcon id={p.icon} size="lg" /><h1>{p.title}</h1></div>
           <p className="sum">{p.summary}</p>
           <div className="p-actions">
             <a className="btn accent" href={`#/advisor?q=${encodeURIComponent(t('prof.askPrompt', { title: p.title }))}`}><Icon name="spark" /> {t('prof.askAi')}</a>

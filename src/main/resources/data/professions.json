@@ -1,876 +1,1656 @@
 {
- "professions": [
-  {
-   "id": "cashier",
-   "category": "old",
-   "icon": "🛒",
-   "automationRisk": 82,
-   "demand": 1,
-   "salary": 1,
-   "growth": "shrinking",
-   "riasec": [
-    1,
-    0,
-    0,
-    3,
-    1,
-    5
-   ],
-   "path": [
+  "professions": [
     {
-     "weeks": 4,
-     "covers": [
-      1,
-      4
-     ]
+      "id": "cashier",
+      "category": "old",
+      "icon": "cashier",
+      "automationRisk": 82,
+      "demand": 1,
+      "salary": 1,
+      "growth": "shrinking",
+      "riasec": [
+        1,
+        0,
+        0,
+        3,
+        1,
+        5
+      ],
+      "path": [
+        {
+          "weeks": 4,
+          "covers": [
+            1,
+            4
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            2
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            3
+          ]
+        }
+      ]
     },
     {
-     "weeks": 6,
-     "covers": [
-      2
-     ]
+      "id": "data-entry",
+      "category": "old",
+      "icon": "data-entry",
+      "automationRisk": 90,
+      "demand": 1,
+      "salary": 1,
+      "growth": "falling",
+      "riasec": [
+        1,
+        1,
+        0,
+        0,
+        0,
+        5
+      ],
+      "path": [
+        {
+          "weeks": 4,
+          "covers": [
+            2,
+            1
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            3
+          ]
+        },
+        {
+          "weeks": 10,
+          "covers": [
+            4
+          ]
+        }
+      ]
     },
     {
-     "weeks": 8,
-     "covers": [
-      3
-     ]
+      "id": "call-center",
+      "category": "old",
+      "icon": "call-center",
+      "automationRisk": 70,
+      "demand": 2,
+      "salary": 2,
+      "growth": "shrinking",
+      "riasec": [
+        0,
+        0,
+        0,
+        4,
+        2,
+        4
+      ],
+      "path": [
+        {
+          "weeks": 6,
+          "covers": [
+            3,
+            1
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            0
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            4,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "travel-agent",
+      "category": "old",
+      "icon": "travel-agent",
+      "automationRisk": 60,
+      "demand": 2,
+      "salary": 2,
+      "growth": "shrinking",
+      "riasec": [
+        0,
+        1,
+        2,
+        4,
+        3,
+        3
+      ],
+      "path": [
+        {
+          "weeks": 3,
+          "covers": [
+            0
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            1,
+            2
+          ]
+        },
+        {
+          "weeks": 10,
+          "covers": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "typesetter",
+      "category": "old",
+      "icon": "typesetter",
+      "automationRisk": 80,
+      "demand": 1,
+      "salary": 2,
+      "growth": "falling",
+      "riasec": [
+        2,
+        0,
+        4,
+        0,
+        0,
+        4
+      ],
+      "path": [
+        {
+          "weeks": 6,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            4
+          ]
+        },
+        {
+          "weeks": 10,
+          "covers": [
+            3,
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "id": "manual-tester",
+      "category": "old",
+      "icon": "manual-tester",
+      "automationRisk": 70,
+      "demand": 2,
+      "salary": 2,
+      "growth": "shrinking",
+      "riasec": [
+        1,
+        3,
+        0,
+        1,
+        0,
+        5
+      ],
+      "path": [
+        {
+          "weeks": 6,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            2
+          ]
+        },
+        {
+          "weeks": 10,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sysadmin-onprem",
+      "category": "old",
+      "icon": "sysadmin-onprem",
+      "automationRisk": 55,
+      "demand": 2,
+      "salary": 3,
+      "growth": "shrinking",
+      "riasec": [
+        4,
+        3,
+        0,
+        1,
+        0,
+        3
+      ],
+      "path": [
+        {
+          "weeks": 10,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            2,
+            3
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dba-classic",
+      "category": "old",
+      "icon": "dba-classic",
+      "automationRisk": 50,
+      "demand": 2,
+      "salary": 3,
+      "growth": "shrinking",
+      "riasec": [
+        1,
+        4,
+        0,
+        0,
+        0,
+        5
+      ],
+      "path": [
+        {
+          "weeks": 10,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            2,
+            3
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "doctor",
+      "category": "stable",
+      "icon": "doctor",
+      "automationRisk": 12,
+      "demand": 5,
+      "salary": 5,
+      "growth": "growing",
+      "riasec": [
+        2,
+        5,
+        1,
+        5,
+        2,
+        2
+      ],
+      "path": [
+        {
+          "weeks": 52,
+          "covers": [
+            4
+          ]
+        },
+        {
+          "weeks": 312,
+          "covers": [
+            0,
+            3
+          ]
+        },
+        {
+          "weeks": 104,
+          "covers": [
+            2,
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nurse",
+      "category": "stable",
+      "icon": "nurse",
+      "automationRisk": 10,
+      "demand": 5,
+      "salary": 3,
+      "growth": "growing",
+      "riasec": [
+        3,
+        3,
+        0,
+        5,
+        1,
+        3
+      ],
+      "path": [
+        {
+          "weeks": 8,
+          "covers": [
+            3
+          ]
+        },
+        {
+          "weeks": 60,
+          "covers": [
+            1,
+            0
+          ]
+        },
+        {
+          "weeks": 40,
+          "covers": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teacher",
+      "category": "stable",
+      "icon": "teacher",
+      "automationRisk": 20,
+      "demand": 4,
+      "salary": 3,
+      "growth": "stable",
+      "riasec": [
+        0,
+        2,
+        3,
+        5,
+        3,
+        2
+      ],
+      "path": [
+        {
+          "weeks": 200,
+          "covers": [
+            0
+          ]
+        },
+        {
+          "weeks": 20,
+          "covers": [
+            2,
+            1
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electrician",
+      "category": "stable",
+      "icon": "electrician",
+      "automationRisk": 15,
+      "demand": 5,
+      "salary": 4,
+      "growth": "growing",
+      "riasec": [
+        5,
+        3,
+        0,
+        1,
+        1,
+        3
+      ],
+      "path": [
+        {
+          "weeks": 40,
+          "covers": [
+            0,
+            3
+          ]
+        },
+        {
+          "weeks": 24,
+          "covers": [
+            1,
+            2
+          ]
+        },
+        {
+          "weeks": 20,
+          "covers": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "civil-engineer",
+      "category": "stable",
+      "icon": "civil-engineer",
+      "automationRisk": 25,
+      "demand": 4,
+      "salary": 4,
+      "growth": "stable",
+      "riasec": [
+        4,
+        4,
+        1,
+        1,
+        3,
+        3
+      ],
+      "path": [
+        {
+          "weeks": 200,
+          "covers": [
+            0,
+            3
+          ]
+        },
+        {
+          "weeks": 12,
+          "covers": [
+            1
+          ]
+        },
+        {
+          "weeks": 12,
+          "covers": [
+            2,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pharmacist",
+      "category": "stable",
+      "icon": "pharmacist",
+      "automationRisk": 35,
+      "demand": 4,
+      "salary": 3,
+      "growth": "stable",
+      "riasec": [
+        1,
+        4,
+        0,
+        3,
+        1,
+        5
+      ],
+      "path": [
+        {
+          "weeks": 200,
+          "covers": [
+            0,
+            3
+          ]
+        },
+        {
+          "weeks": 20,
+          "covers": [
+            1,
+            2
+          ]
+        },
+        {
+          "weeks": 30,
+          "covers": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "psychologist",
+      "category": "stable",
+      "icon": "psychologist",
+      "automationRisk": 12,
+      "demand": 4,
+      "salary": 3,
+      "growth": "growing",
+      "riasec": [
+        0,
+        4,
+        2,
+        5,
+        2,
+        1
+      ],
+      "path": [
+        {
+          "weeks": 200,
+          "covers": [
+            2
+          ]
+        },
+        {
+          "weeks": 60,
+          "covers": [
+            0,
+            3
+          ]
+        },
+        {
+          "weeks": 80,
+          "covers": [
+            1,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "backend-dev",
+      "category": "stable",
+      "icon": "backend-dev",
+      "automationRisk": 25,
+      "demand": 5,
+      "salary": 5,
+      "growth": "growing",
+      "riasec": [
+        1,
+        5,
+        2,
+        1,
+        1,
+        3
+      ],
+      "path": [
+        {
+          "weeks": 10,
+          "covers": [
+            0,
+            2
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            1
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mobile-dev",
+      "category": "stable",
+      "icon": "mobile-dev",
+      "automationRisk": 30,
+      "demand": 4,
+      "salary": 4,
+      "growth": "stable",
+      "riasec": [
+        1,
+        4,
+        4,
+        1,
+        1,
+        2
+      ],
+      "path": [
+        {
+          "weeks": 8,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            2
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "qa-automation",
+      "category": "stable",
+      "icon": "qa-automation",
+      "automationRisk": 30,
+      "demand": 4,
+      "salary": 4,
+      "growth": "growing",
+      "riasec": [
+        1,
+        5,
+        1,
+        1,
+        0,
+        4
+      ],
+      "path": [
+        {
+          "weeks": 8,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            2
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quant-analyst",
+      "category": "stable",
+      "icon": "quant-analyst",
+      "automationRisk": 25,
+      "demand": 3,
+      "salary": 5,
+      "growth": "stable",
+      "riasec": [
+        0,
+        5,
+        1,
+        0,
+        3,
+        4
+      ],
+      "path": [
+        {
+          "weeks": 12,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 10,
+          "covers": [
+            2
+          ]
+        },
+        {
+          "weeks": 10,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "actuary",
+      "category": "stable",
+      "icon": "actuary",
+      "automationRisk": 30,
+      "demand": 3,
+      "salary": 5,
+      "growth": "stable",
+      "riasec": [
+        0,
+        5,
+        0,
+        1,
+        2,
+        5
+      ],
+      "path": [
+        {
+          "weeks": 20,
+          "covers": [
+            0
+          ]
+        },
+        {
+          "weeks": 20,
+          "covers": [
+            1,
+            2
+          ]
+        },
+        {
+          "weeks": 10,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cryptographer",
+      "category": "stable",
+      "icon": "cryptographer",
+      "automationRisk": 15,
+      "demand": 3,
+      "salary": 5,
+      "growth": "growing",
+      "riasec": [
+        0,
+        5,
+        1,
+        0,
+        0,
+        4
+      ],
+      "path": [
+        {
+          "weeks": 16,
+          "covers": [
+            0
+          ]
+        },
+        {
+          "weeks": 12,
+          "covers": [
+            1,
+            2
+          ]
+        },
+        {
+          "weeks": 10,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "embedded-engineer",
+      "category": "stable",
+      "icon": "embedded-engineer",
+      "automationRisk": 20,
+      "demand": 4,
+      "salary": 4,
+      "growth": "growing",
+      "riasec": [
+        5,
+        4,
+        1,
+        0,
+        0,
+        3
+      ],
+      "path": [
+        {
+          "weeks": 10,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            2,
+            3
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "operations-research",
+      "category": "stable",
+      "icon": "operations-research",
+      "automationRisk": 25,
+      "demand": 3,
+      "salary": 4,
+      "growth": "stable",
+      "riasec": [
+        0,
+        5,
+        1,
+        1,
+        2,
+        4
+      ],
+      "path": [
+        {
+          "weeks": 10,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            2,
+            3
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "math-cs-teacher",
+      "category": "stable",
+      "icon": "math-cs-teacher",
+      "automationRisk": 15,
+      "demand": 4,
+      "salary": 3,
+      "growth": "stable",
+      "riasec": [
+        0,
+        4,
+        2,
+        5,
+        2,
+        3
+      ],
+      "path": [
+        {
+          "weeks": 20,
+          "covers": [
+            0
+          ]
+        },
+        {
+          "weeks": 12,
+          "covers": [
+            1,
+            2
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-engineer",
+      "category": "new",
+      "icon": "ai-engineer",
+      "automationRisk": 20,
+      "demand": 5,
+      "salary": 5,
+      "growth": "fast",
+      "riasec": [
+        2,
+        5,
+        3,
+        1,
+        2,
+        2
+      ],
+      "path": [
+        {
+          "weeks": 8,
+          "covers": [
+            0,
+            5
+          ]
+        },
+        {
+          "weeks": 4,
+          "covers": [
+            1
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            2,
+            4
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fullstack-dev",
+      "category": "new",
+      "icon": "fullstack-dev",
+      "automationRisk": 35,
+      "demand": 4,
+      "salary": 4,
+      "growth": "growing",
+      "riasec": [
+        2,
+        4,
+        3,
+        1,
+        2,
+        3
+      ],
+      "path": [
+        {
+          "weeks": 10,
+          "covers": [
+            0
+          ]
+        },
+        {
+          "weeks": 12,
+          "covers": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-analyst",
+      "category": "new",
+      "icon": "data-analyst",
+      "automationRisk": 40,
+      "demand": 4,
+      "salary": 4,
+      "growth": "growing",
+      "riasec": [
+        0,
+        5,
+        1,
+        1,
+        2,
+        4
+      ],
+      "path": [
+        {
+          "weeks": 6,
+          "covers": [
+            0
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            1
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            2,
+            3
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cloud-devops",
+      "category": "new",
+      "icon": "cloud-devops",
+      "automationRisk": 30,
+      "demand": 5,
+      "salary": 5,
+      "growth": "growing",
+      "riasec": [
+        3,
+        4,
+        0,
+        1,
+        1,
+        4
+      ],
+      "path": [
+        {
+          "weeks": 8,
+          "covers": [
+            0
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            1
+          ]
+        },
+        {
+          "weeks": 12,
+          "covers": [
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "category": "new",
+      "icon": "cybersecurity",
+      "automationRisk": 15,
+      "demand": 5,
+      "salary": 5,
+      "growth": "fast",
+      "riasec": [
+        2,
+        5,
+        0,
+        1,
+        2,
+        4
+      ],
+      "path": [
+        {
+          "weeks": 10,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 10,
+          "covers": [
+            2,
+            3
+          ]
+        },
+        {
+          "weeks": 12,
+          "covers": [
+            4,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ux-designer",
+      "category": "new",
+      "icon": "ux-designer",
+      "automationRisk": 40,
+      "demand": 3,
+      "salary": 4,
+      "growth": "stable",
+      "riasec": [
+        1,
+        3,
+        5,
+        3,
+        2,
+        1
+      ],
+      "path": [
+        {
+          "weeks": 6,
+          "covers": [
+            2
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            0,
+            3,
+            4
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            1,
+            5
+          ]
+        }
+      ]
+    },
+    {
+      "id": "green-energy",
+      "category": "new",
+      "icon": "green-energy",
+      "automationRisk": 15,
+      "demand": 5,
+      "salary": 4,
+      "growth": "fast",
+      "riasec": [
+        5,
+        4,
+        1,
+        1,
+        2,
+        3
+      ],
+      "path": [
+        {
+          "weeks": 40,
+          "covers": [
+            0
+          ]
+        },
+        {
+          "weeks": 10,
+          "covers": [
+            1,
+            2
+          ]
+        },
+        {
+          "weeks": 10,
+          "covers": [
+            4,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drone-operator",
+      "category": "new",
+      "icon": "drone-operator",
+      "automationRisk": 25,
+      "demand": 3,
+      "salary": 3,
+      "growth": "growing",
+      "riasec": [
+        5,
+        3,
+        2,
+        0,
+        1,
+        2
+      ],
+      "path": [
+        {
+          "weeks": 6,
+          "covers": [
+            0,
+            3
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            2,
+            4
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "id": "robotics-tech",
+      "category": "new",
+      "icon": "robotics-tech",
+      "automationRisk": 15,
+      "demand": 4,
+      "salary": 4,
+      "growth": "growing",
+      "riasec": [
+        5,
+        4,
+        1,
+        0,
+        1,
+        3
+      ],
+      "path": [
+        {
+          "weeks": 24,
+          "covers": [
+            0,
+            2
+          ]
+        },
+        {
+          "weeks": 12,
+          "covers": [
+            1,
+            4
+          ]
+        },
+        {
+          "weeks": 12,
+          "covers": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-product-manager",
+      "category": "new",
+      "icon": "ai-product-manager",
+      "automationRisk": 25,
+      "demand": 4,
+      "salary": 5,
+      "growth": "growing",
+      "riasec": [
+        0,
+        3,
+        2,
+        3,
+        5,
+        3
+      ],
+      "path": [
+        {
+          "weeks": 8,
+          "covers": [
+            0,
+            4
+          ]
+        },
+        {
+          "weeks": 4,
+          "covers": [
+            1,
+            5
+          ]
+        },
+        {
+          "weeks": 6,
+          "covers": [
+            2,
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-scientist",
+      "category": "new",
+      "icon": "data-scientist",
+      "automationRisk": 30,
+      "demand": 4,
+      "salary": 5,
+      "growth": "growing",
+      "riasec": [
+        0,
+        5,
+        2,
+        1,
+        2,
+        3
+      ],
+      "path": [
+        {
+          "weeks": 10,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 10,
+          "covers": [
+            2
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ml-engineer",
+      "category": "new",
+      "icon": "ml-engineer",
+      "automationRisk": 20,
+      "demand": 5,
+      "salary": 5,
+      "growth": "fast",
+      "riasec": [
+        1,
+        5,
+        2,
+        0,
+        1,
+        2
+      ],
+      "path": [
+        {
+          "weeks": 10,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 12,
+          "covers": [
+            2
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "data-engineer",
+      "category": "new",
+      "icon": "data-engineer",
+      "automationRisk": 25,
+      "demand": 5,
+      "salary": 5,
+      "growth": "growing",
+      "riasec": [
+        1,
+        5,
+        1,
+        0,
+        1,
+        4
+      ],
+      "path": [
+        {
+          "weeks": 8,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            2
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mlops-engineer",
+      "category": "new",
+      "icon": "mlops-engineer",
+      "automationRisk": 20,
+      "demand": 4,
+      "salary": 5,
+      "growth": "fast",
+      "riasec": [
+        2,
+        5,
+        0,
+        0,
+        1,
+        4
+      ],
+      "path": [
+        {
+          "weeks": 6,
+          "covers": [
+            0
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            1,
+            2
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai-researcher",
+      "category": "new",
+      "icon": "ai-researcher",
+      "automationRisk": 10,
+      "demand": 3,
+      "salary": 5,
+      "growth": "fast",
+      "riasec": [
+        0,
+        5,
+        4,
+        1,
+        1,
+        1
+      ],
+      "path": [
+        {
+          "weeks": 16,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 12,
+          "covers": [
+            2
+          ]
+        },
+        {
+          "weeks": 12,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "computer-vision",
+      "category": "new",
+      "icon": "computer-vision",
+      "automationRisk": 20,
+      "demand": 4,
+      "salary": 5,
+      "growth": "growing",
+      "riasec": [
+        2,
+        5,
+        3,
+        0,
+        1,
+        2
+      ],
+      "path": [
+        {
+          "weeks": 8,
+          "covers": [
+            0
+          ]
+        },
+        {
+          "weeks": 10,
+          "covers": [
+            1,
+            2
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bioinformatician",
+      "category": "new",
+      "icon": "bioinformatician",
+      "automationRisk": 20,
+      "demand": 3,
+      "salary": 4,
+      "growth": "growing",
+      "riasec": [
+        1,
+        5,
+        2,
+        2,
+        0,
+        3
+      ],
+      "path": [
+        {
+          "weeks": 10,
+          "covers": [
+            0,
+            1
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            2,
+            3
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            4
+          ]
+        }
+      ]
+    },
+    {
+      "id": "quantum-software",
+      "category": "new",
+      "icon": "quantum-software",
+      "automationRisk": 5,
+      "demand": 2,
+      "salary": 5,
+      "growth": "fast",
+      "riasec": [
+        1,
+        5,
+        3,
+        0,
+        1,
+        1
+      ],
+      "path": [
+        {
+          "weeks": 12,
+          "covers": [
+            0
+          ]
+        },
+        {
+          "weeks": 10,
+          "covers": [
+            1,
+            2
+          ]
+        },
+        {
+          "weeks": 8,
+          "covers": [
+            3,
+            4
+          ]
+        }
+      ]
     }
-   ]
-  },
-  {
-   "id": "data-entry",
-   "category": "old",
-   "icon": "⌨️",
-   "automationRisk": 90,
-   "demand": 1,
-   "salary": 1,
-   "growth": "falling",
-   "riasec": [
-    1,
-    1,
-    0,
-    0,
-    0,
-    5
-   ],
-   "path": [
-    {
-     "weeks": 4,
-     "covers": [
-      2,
-      1
-     ]
-    },
-    {
-     "weeks": 6,
-     "covers": [
-      3
-     ]
-    },
-    {
-     "weeks": 10,
-     "covers": [
-      4
-     ]
-    }
-   ]
-  },
-  {
-   "id": "call-center",
-   "category": "old",
-   "icon": "🎧",
-   "automationRisk": 70,
-   "demand": 2,
-   "salary": 2,
-   "growth": "shrinking",
-   "riasec": [
-    0,
-    0,
-    0,
-    4,
-    2,
-    4
-   ],
-   "path": [
-    {
-     "weeks": 6,
-     "covers": [
-      3,
-      1
-     ]
-    },
-    {
-     "weeks": 6,
-     "covers": [
-      0
-     ]
-    },
-    {
-     "weeks": 8,
-     "covers": [
-      4,
-      2
-     ]
-    }
-   ]
-  },
-  {
-   "id": "travel-agent",
-   "category": "old",
-   "icon": "🧳",
-   "automationRisk": 60,
-   "demand": 2,
-   "salary": 2,
-   "growth": "shrinking",
-   "riasec": [
-    0,
-    1,
-    2,
-    4,
-    3,
-    3
-   ],
-   "path": [
-    {
-     "weeks": 3,
-     "covers": [
-      0
-     ]
-    },
-    {
-     "weeks": 8,
-     "covers": [
-      1,
-      2
-     ]
-    },
-    {
-     "weeks": 10,
-     "covers": [
-      3
-     ]
-    }
-   ]
-  },
-  {
-   "id": "typesetter",
-   "category": "old",
-   "icon": "📰",
-   "automationRisk": 80,
-   "demand": 1,
-   "salary": 2,
-   "growth": "falling",
-   "riasec": [
-    2,
-    0,
-    4,
-    0,
-    0,
-    4
-   ],
-   "path": [
-    {
-     "weeks": 6,
-     "covers": [
-      0,
-      1
-     ]
-    },
-    {
-     "weeks": 8,
-     "covers": [
-      4
-     ]
-    },
-    {
-     "weeks": 10,
-     "covers": [
-      3,
-      2
-     ]
-    }
-   ]
-  },
-  {
-   "id": "doctor",
-   "category": "stable",
-   "icon": "🩺",
-   "automationRisk": 12,
-   "demand": 5,
-   "salary": 5,
-   "growth": "growing",
-   "riasec": [
-    2,
-    5,
-    1,
-    5,
-    2,
-    2
-   ],
-   "path": [
-    {
-     "weeks": 52,
-     "covers": [
-      4
-     ]
-    },
-    {
-     "weeks": 312,
-     "covers": [
-      0,
-      3
-     ]
-    },
-    {
-     "weeks": 104,
-     "covers": [
-      2,
-      1
-     ]
-    }
-   ]
-  },
-  {
-   "id": "nurse",
-   "category": "stable",
-   "icon": "💉",
-   "automationRisk": 10,
-   "demand": 5,
-   "salary": 3,
-   "growth": "growing",
-   "riasec": [
-    3,
-    3,
-    0,
-    5,
-    1,
-    3
-   ],
-   "path": [
-    {
-     "weeks": 8,
-     "covers": [
-      3
-     ]
-    },
-    {
-     "weeks": 60,
-     "covers": [
-      1,
-      0
-     ]
-    },
-    {
-     "weeks": 40,
-     "covers": [
-      2,
-      4
-     ]
-    }
-   ]
-  },
-  {
-   "id": "teacher",
-   "category": "stable",
-   "icon": "🍎",
-   "automationRisk": 20,
-   "demand": 4,
-   "salary": 3,
-   "growth": "stable",
-   "riasec": [
-    0,
-    2,
-    3,
-    5,
-    3,
-    2
-   ],
-   "path": [
-    {
-     "weeks": 200,
-     "covers": [
-      0
-     ]
-    },
-    {
-     "weeks": 20,
-     "covers": [
-      2,
-      1
-     ]
-    },
-    {
-     "weeks": 6,
-     "covers": [
-      3,
-      4
-     ]
-    }
-   ]
-  },
-  {
-   "id": "electrician",
-   "category": "stable",
-   "icon": "🔌",
-   "automationRisk": 15,
-   "demand": 5,
-   "salary": 4,
-   "growth": "growing",
-   "riasec": [
-    5,
-    3,
-    0,
-    1,
-    1,
-    3
-   ],
-   "path": [
-    {
-     "weeks": 40,
-     "covers": [
-      0,
-      3
-     ]
-    },
-    {
-     "weeks": 24,
-     "covers": [
-      1,
-      2
-     ]
-    },
-    {
-     "weeks": 20,
-     "covers": [
-      4
-     ]
-    }
-   ]
-  },
-  {
-   "id": "civil-engineer",
-   "category": "stable",
-   "icon": "🏗️",
-   "automationRisk": 25,
-   "demand": 4,
-   "salary": 4,
-   "growth": "stable",
-   "riasec": [
-    4,
-    4,
-    1,
-    1,
-    3,
-    3
-   ],
-   "path": [
-    {
-     "weeks": 200,
-     "covers": [
-      0,
-      3
-     ]
-    },
-    {
-     "weeks": 12,
-     "covers": [
-      1
-     ]
-    },
-    {
-     "weeks": 12,
-     "covers": [
-      2,
-      4
-     ]
-    }
-   ]
-  },
-  {
-   "id": "pharmacist",
-   "category": "stable",
-   "icon": "💊",
-   "automationRisk": 35,
-   "demand": 4,
-   "salary": 3,
-   "growth": "stable",
-   "riasec": [
-    1,
-    4,
-    0,
-    3,
-    1,
-    5
-   ],
-   "path": [
-    {
-     "weeks": 200,
-     "covers": [
-      0,
-      3
-     ]
-    },
-    {
-     "weeks": 20,
-     "covers": [
-      1,
-      2
-     ]
-    },
-    {
-     "weeks": 30,
-     "covers": [
-      4
-     ]
-    }
-   ]
-  },
-  {
-   "id": "psychologist",
-   "category": "stable",
-   "icon": "🧠",
-   "automationRisk": 12,
-   "demand": 4,
-   "salary": 3,
-   "growth": "growing",
-   "riasec": [
-    0,
-    4,
-    2,
-    5,
-    2,
-    1
-   ],
-   "path": [
-    {
-     "weeks": 200,
-     "covers": [
-      2
-     ]
-    },
-    {
-     "weeks": 60,
-     "covers": [
-      0,
-      3
-     ]
-    },
-    {
-     "weeks": 80,
-     "covers": [
-      1,
-      4
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ai-engineer",
-   "category": "new",
-   "icon": "🤖",
-   "automationRisk": 20,
-   "demand": 5,
-   "salary": 5,
-   "growth": "fast",
-   "riasec": [
-    2,
-    5,
-    3,
-    1,
-    2,
-    2
-   ],
-   "path": [
-    {
-     "weeks": 8,
-     "covers": [
-      0,
-      5
-     ]
-    },
-    {
-     "weeks": 4,
-     "covers": [
-      1
-     ]
-    },
-    {
-     "weeks": 8,
-     "covers": [
-      2,
-      4
-     ]
-    },
-    {
-     "weeks": 6,
-     "covers": [
-      3
-     ]
-    }
-   ]
-  },
-  {
-   "id": "fullstack-dev",
-   "category": "new",
-   "icon": "💻",
-   "automationRisk": 35,
-   "demand": 4,
-   "salary": 4,
-   "growth": "growing",
-   "riasec": [
-    2,
-    4,
-    3,
-    1,
-    2,
-    3
-   ],
-   "path": [
-    {
-     "weeks": 10,
-     "covers": [
-      0
-     ]
-    },
-    {
-     "weeks": 12,
-     "covers": [
-      1,
-      2,
-      3
-     ]
-    },
-    {
-     "weeks": 6,
-     "covers": [
-      4,
-      5
-     ]
-    }
-   ]
-  },
-  {
-   "id": "data-analyst",
-   "category": "new",
-   "icon": "📊",
-   "automationRisk": 40,
-   "demand": 4,
-   "salary": 4,
-   "growth": "growing",
-   "riasec": [
-    0,
-    5,
-    1,
-    1,
-    2,
-    4
-   ],
-   "path": [
-    {
-     "weeks": 6,
-     "covers": [
-      0
-     ]
-    },
-    {
-     "weeks": 8,
-     "covers": [
-      1
-     ]
-    },
-    {
-     "weeks": 8,
-     "covers": [
-      2,
-      3
-     ]
-    },
-    {
-     "weeks": 6,
-     "covers": [
-      4,
-      5
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cloud-devops",
-   "category": "new",
-   "icon": "☁️",
-   "automationRisk": 30,
-   "demand": 5,
-   "salary": 5,
-   "growth": "growing",
-   "riasec": [
-    3,
-    4,
-    0,
-    1,
-    1,
-    4
-   ],
-   "path": [
-    {
-     "weeks": 8,
-     "covers": [
-      0
-     ]
-    },
-    {
-     "weeks": 8,
-     "covers": [
-      1
-     ]
-    },
-    {
-     "weeks": 12,
-     "covers": [
-      2,
-      3,
-      4,
-      5
-     ]
-    }
-   ]
-  },
-  {
-   "id": "cybersecurity",
-   "category": "new",
-   "icon": "🛡️",
-   "automationRisk": 15,
-   "demand": 5,
-   "salary": 5,
-   "growth": "fast",
-   "riasec": [
-    2,
-    5,
-    0,
-    1,
-    2,
-    4
-   ],
-   "path": [
-    {
-     "weeks": 10,
-     "covers": [
-      0,
-      1
-     ]
-    },
-    {
-     "weeks": 10,
-     "covers": [
-      2,
-      3
-     ]
-    },
-    {
-     "weeks": 12,
-     "covers": [
-      4,
-      5
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ux-designer",
-   "category": "new",
-   "icon": "🎨",
-   "automationRisk": 40,
-   "demand": 3,
-   "salary": 4,
-   "growth": "stable",
-   "riasec": [
-    1,
-    3,
-    5,
-    3,
-    2,
-    1
-   ],
-   "path": [
-    {
-     "weeks": 6,
-     "covers": [
-      2
-     ]
-    },
-    {
-     "weeks": 6,
-     "covers": [
-      0,
-      3,
-      4
-     ]
-    },
-    {
-     "weeks": 6,
-     "covers": [
-      1,
-      5
-     ]
-    }
-   ]
-  },
-  {
-   "id": "green-energy",
-   "category": "new",
-   "icon": "☀️",
-   "automationRisk": 15,
-   "demand": 5,
-   "salary": 4,
-   "growth": "fast",
-   "riasec": [
-    5,
-    4,
-    1,
-    1,
-    2,
-    3
-   ],
-   "path": [
-    {
-     "weeks": 40,
-     "covers": [
-      0
-     ]
-    },
-    {
-     "weeks": 10,
-     "covers": [
-      1,
-      2
-     ]
-    },
-    {
-     "weeks": 10,
-     "covers": [
-      4,
-      3
-     ]
-    }
-   ]
-  },
-  {
-   "id": "drone-operator",
-   "category": "new",
-   "icon": "🚁",
-   "automationRisk": 25,
-   "demand": 3,
-   "salary": 3,
-   "growth": "growing",
-   "riasec": [
-    5,
-    3,
-    2,
-    0,
-    1,
-    2
-   ],
-   "path": [
-    {
-     "weeks": 6,
-     "covers": [
-      0,
-      3
-     ]
-    },
-    {
-     "weeks": 8,
-     "covers": [
-      2,
-      4
-     ]
-    },
-    {
-     "weeks": 8,
-     "covers": [
-      1
-     ]
-    }
-   ]
-  },
-  {
-   "id": "robotics-tech",
-   "category": "new",
-   "icon": "🦾",
-   "automationRisk": 15,
-   "demand": 4,
-   "salary": 4,
-   "growth": "growing",
-   "riasec": [
-    5,
-    4,
-    1,
-    0,
-    1,
-    3
-   ],
-   "path": [
-    {
-     "weeks": 24,
-     "covers": [
-      0,
-      2
-     ]
-    },
-    {
-     "weeks": 12,
-     "covers": [
-      1,
-      4
-     ]
-    },
-    {
-     "weeks": 12,
-     "covers": [
-      3
-     ]
-    }
-   ]
-  },
-  {
-   "id": "ai-product-manager",
-   "category": "new",
-   "icon": "🧭",
-   "automationRisk": 25,
-   "demand": 4,
-   "salary": 5,
-   "growth": "growing",
-   "riasec": [
-    0,
-    3,
-    2,
-    3,
-    5,
-    3
-   ],
-   "path": [
-    {
-     "weeks": 8,
-     "covers": [
-      0,
-      4
-     ]
-    },
-    {
-     "weeks": 4,
-     "covers": [
-      1,
-      5
-     ]
-    },
-    {
-     "weeks": 6,
-     "covers": [
-      2,
-      3
-     ]
-    }
-   ]
-  }
- ]
+  ]
 }

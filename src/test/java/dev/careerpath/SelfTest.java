@@ -201,6 +201,29 @@ public final class SelfTest {
             check(hi.search("מה מזג האוויר מחר בפריז", 5).coverage() < AdvisorService.MIN_COVERAGE, "off-topic");
         });
 
+        test("IT and mathematics professions are in the catalog with icon keys, not emoji", () -> {
+            eq(42, kb.professions().size(), "profession count");
+            for (String id : List.of("data-scientist", "ml-engineer", "quant-analyst", "actuary", "cryptographer", "quantum-software", "manual-tester")) {
+                var p = kb.professions().stream().filter(x -> x.id().equals(id)).findFirst().orElseThrow(() -> new AssertionError("missing " + id));
+                eq(id, p.icon(), id + " icon key");
+            }
+            for (var p : kb.professions()) check(p.icon().chars().allMatch(c -> c < 128), p.id() + " icon must be an ASCII key");
+        });
+        test("new professions are found by title and by question in every language", () -> {
+            for (Lang l : Lang.values()) {
+                KnowledgeBase k = KnowledgeBase.loadBundled(l);
+                HybridIndex hx = new HybridIndex(k.chunks(), Analyzer.of(l));
+                for (var p : k.professions())
+                    eq(p.id(), hx.search(p.title(), 5).hits().get(0).chunk().professionId(), l + " title " + p.id());
+            }
+            KnowledgeBase en = KnowledgeBase.loadBundled(Lang.EN);
+            HybridIndex ei = new HybridIndex(en.chunks(), Analyzer.of(Lang.EN));
+            eq("actuary", ei.search("what does an actuary do", 5).hits().get(0).chunk().professionId(), "actuary");
+            eq("cryptographer", ei.search("cryptography number theory career", 5).hits().get(0).chunk().professionId(), "crypto");
+            eq("quant-analyst", ei.search("how much do quants earn", 5).hits().get(0).chunk().professionId(), "quant salary");
+            eq("ai-engineer", ei.search("What skills does an AI engineer need?", 5).hits().get(0).chunk().professionId(), "AI engineer still first");
+        });
+
         System.out.println("Advisor");
         test("guard message and sources are localized per language", () -> {
             Map<Lang, String> seen = new java.util.EnumMap<>(Lang.class);
